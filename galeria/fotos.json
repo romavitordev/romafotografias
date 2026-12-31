@@ -65,8 +65,8 @@
         {
           "arquivo": "RetratosFotos/ret_passos_que_carregam_historias.jpg",
           "titulo": "Passos que carregam histórias",
-          "w": 1536,
-          "h": 1920
+          "w": 1080,
+          "h": 1350
         },
         {
           "arquivo": "RetratosFotos/ret_tedio.jpg",
@@ -787,8 +787,8 @@
       "slug": "forza",
       "pagina": "forza.html",
       "titulo": "Capturas virtuais",
-      "descricao": "Composição e luz praticadas dentro dos games: The Last of Us Part II, Cyberpunk 2077 e Forza Horizon.",
-      "descricao_en": "Composition and light practiced inside games: The Last of Us Part II, Cyberpunk 2077 and Forza Horizon.",
+      "descricao": "Composição e luz praticadas dentro dos games: The Last of Us Part II, Cyberpunk 2077, GTA VI e Forza Horizon.",
+      "descricao_en": "Composition and light practiced inside games: The Last of Us Part II, Cyberpunk 2077, GTA VI and Forza Horizon.",
       "capa": "ForzaFotos/game_01.jpg",
       "pasta": "ForzaFotos",
       "ordem": "serie",
@@ -972,6 +972,78 @@
           "titulo": "Quarto vermelho",
           "w": 1920,
           "h": 1080
+        },
+        {
+          "arquivo": "ForzaFotos/game_32.jpg",
+          "titulo": "Rastro violeta",
+          "w": 1920,
+          "h": 1080
+        },
+        {
+          "arquivo": "ForzaFotos/game_33.jpg",
+          "titulo": "Entre os juncos",
+          "w": 1920,
+          "h": 1035
+        },
+        {
+          "arquivo": "ForzaFotos/game_34.jpg",
+          "titulo": "Farol aceso",
+          "w": 1920,
+          "h": 1080
+        },
+        {
+          "arquivo": "ForzaFotos/game_35.jpg",
+          "titulo": "Fumaça e neon",
+          "w": 1920,
+          "h": 1080
+        },
+        {
+          "arquivo": "ForzaFotos/game_36.jpg",
+          "titulo": "Voando baixo",
+          "w": 1920,
+          "h": 814
+        },
+        {
+          "arquivo": "ForzaFotos/game_37.jpg",
+          "titulo": "De olho no retrovisor",
+          "w": 1920,
+          "h": 1106
+        },
+        {
+          "arquivo": "ForzaFotos/game_38.jpg",
+          "titulo": "Braço na janela",
+          "w": 1920,
+          "h": 1106
+        },
+        {
+          "arquivo": "ForzaFotos/game_39.jpg",
+          "titulo": "O vendedor de flores",
+          "w": 1920,
+          "h": 814
+        },
+        {
+          "arquivo": "ForzaFotos/game_40.jpg",
+          "titulo": "Uma cerveja à sombra",
+          "w": 1920,
+          "h": 1080
+        },
+        {
+          "arquivo": "ForzaFotos/game_41.jpg",
+          "titulo": "Jet ski ao entardecer",
+          "w": 1920,
+          "h": 957
+        },
+        {
+          "arquivo": "ForzaFotos/game_42.jpg",
+          "titulo": "Fundo azul",
+          "w": 1920,
+          "h": 957
+        },
+        {
+          "arquivo": "ForzaFotos/game_43.jpg",
+          "titulo": "Duas cadeiras vazias",
+          "w": 1920,
+          "h": 957
         },
         {
           "arquivo": "ForzaFotos/for_acura.png",
