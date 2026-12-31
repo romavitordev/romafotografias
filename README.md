@@ -45,7 +45,15 @@ O menu de cima tem **PT | EN**. O idioma é escolhido assim: `?lang=pt` ou `?lan
 
 A foto entra no topo da sala com um título derivado do nome do arquivo (`ret_ensaio_ana.jpg` → "Ensaio ana"). Quer um título melhor? Edite o campo `"titulo"` dela em `galeria/fotos.json`: títulos editados **nunca** são sobrescritos.
 
-**Parede de destaques:** para escolher o que aparece na entrada, edite a lista `"destaques"` no manifesto (caminhos das fotos, na ordem de exibição).
+**Parede de destaques:** a entrada se cura sozinha. A cada foto nova, [`scripts/curadoria.mjs`](scripts/curadoria.mjs) escolhe as 20 mais recentes, com no máximo 2 por série e 4 por sala, e arruma a parede para que cores parecidas fiquem próximas. Para interferir, edite o bloco `"curadoria"` em `galeria/fotos.json`:
+
+| Opção | O que faz |
+|---|---|
+| `fixas` | fotos que sempre entram |
+| `fora` | fotos que nunca entram |
+| `favoritas` | passam na frente entre fotos do mesmo dia |
+| `quantidade`, `porSerie`, `porSala` | tamanho da parede e limites |
+| `automatica: false` | desliga tudo: a lista `"destaques"` volta a ser escolhida à mão, na ordem de exibição |
 
 > Dica: evite exportar com moldura branca. Na parede, a própria página já faz o papel de passe-partout.
 
@@ -61,6 +69,7 @@ miniaturas/             versões leves para a parede (geradas)
 assets/styles.css       visual da exposição (Cormorant Garamond + Jost)
 assets/main.js          parede, índice das salas, lightbox, formulário
 scripts/gera-galeria.mjs  manifesto + miniaturas (roda no Action ou local)
+scripts/curadoria.mjs   escolhe e arruma os destaques da entrada
 .github/workflows/galeria.yml  otimização, manifesto e miniaturas automáticos
 ```
 

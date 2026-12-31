@@ -1,26 +1,67 @@
 {
-  "_comentario": "Manifesto da exposição. Cada categoria é uma \"sala\". Gerado/atualizado por scripts/gera-galeria.mjs (e pelo GitHub Action a cada push). Títulos e \"destaques\" editados à mão são preservados.",
+  "_comentario": "Manifesto da exposição. Cada categoria é uma \"sala\". Gerado/atualizado por scripts/gera-galeria.mjs (e pelo GitHub Action a cada push). Títulos editados à mão são preservados. Os \"destaques\" são refeitos pela curadoria automática (opções no bloco \"curadoria\", explicadas em scripts/curadoria.mjs).",
+  "curadoria": {
+    "automatica": true,
+    "quantidade": 20,
+    "porSerie": 2,
+    "porSala": 4,
+    "fixas": [],
+    "fora": [],
+    "favoritas": [
+      "RetratosFotos/ret_ibiuna_carro_azul.jpg",
+      "AnimaisFotos/ani_ibiuna_papagaio.jpg",
+      "AnimaisFotos/ani_ibiuna_galinha.jpg",
+      "ForzaFotos/game_32.jpg",
+      "ForzaFotos/game_33.jpg",
+      "ForzaFotos/game_35.jpg",
+      "ForzaFotos/game_39.jpg",
+      "NaturezaFotos/nat_ibiuna_pano.jpg",
+      "RetratosFotos/ret_filomena_orquidea.jpg",
+      "RetratosFotos/ret_filomena_ceu.jpg",
+      "RetratosFotos/ret_ibiuna_olhar.jpg",
+      "RetratosFotos/ret_gu.jpg",
+      "AnimaisFotos/ani_passaros.jpg",
+      "TardeFotos/tar_marcacao.jpg",
+      "MemoriasFotos/mem_historias_do_passado.jpg",
+      "NaturezaFotos/nat_a_beleza_que_nao_precisa_da_escuridao.jpg",
+      "ArquiteturaFotos/arq_sinal_aberto.jpg",
+      "NaturezaFotos/nat_o_coracao_da_natureza_sangra_o_tempo_tod.jpg",
+      "AnimaisFotos/ani_amora.jpg",
+      "RetratosFotos/ret_dois_senhores.jpg",
+      "ForzaFotos/for_porsheazul.png",
+      "ArquiteturaFotos/arq_chamine.jpg",
+      "RetratosFotos/ret_pai_bw.jpg",
+      "ResenhaFotos/res_luz_azul.jpg",
+      "ArquiteturaFotos/arq_as_vezes_a_alegria_esta_perto_e_so_obser.jpg",
+      "CarrosFotos/car_touro.jpg",
+      "TardeFotos/tar_sorriso.jpg",
+      "ForzaFotos/game_29.jpg",
+      "capa_retrato.jpg",
+      "RetratosFotos/ret_gu_sol.jpg",
+      "ArquiteturaFotos/arq_luzes_que_trazem_noticias.jpg"
+    ]
+  },
   "destaques": [
-    "RetratosFotos/ret_gu.jpg",
+    "NaturezaFotos/nat_ibiuna_pano.jpg",
     "AnimaisFotos/ani_passaros.jpg",
+    "RetratosFotos/ret_filomena_orquidea.jpg",
+    "AnimaisFotos/ani_ibiuna_galinha.jpg",
     "TardeFotos/tar_marcacao.jpg",
-    "MemoriasFotos/mem_historias_do_passado.jpg",
-    "NaturezaFotos/nat_a_beleza_que_nao_precisa_da_escuridao.jpg",
+    "ForzaFotos/game_33.jpg",
+    "RetratosFotos/ret_filomena_ceu.jpg",
+    "AnimaisFotos/ani_ibiuna_papagaio.jpg",
+    "NaturezaFotos/nat_ibiuna_cds.jpg",
+    "RetratosFotos/ret_ibiuna_carro_azul.jpg",
     "ArquiteturaFotos/arq_sinal_aberto.jpg",
+    "ArquiteturaFotos/homem em seu caminhao.jpg",
+    "ArquiteturaFotos/apenas um lugar.jpg",
+    "ForzaFotos/game_39.jpg",
     "NaturezaFotos/nat_o_coracao_da_natureza_sangra_o_tempo_tod.jpg",
-    "AnimaisFotos/ani_amora.jpg",
-    "RetratosFotos/ret_dois_senhores.jpg",
-    "ForzaFotos/for_porsheazul.png",
-    "ArquiteturaFotos/arq_chamine.jpg",
-    "RetratosFotos/ret_pai_bw.jpg",
-    "ResenhaFotos/res_luz_azul.jpg",
-    "ArquiteturaFotos/arq_as_vezes_a_alegria_esta_perto_e_so_obser.jpg",
-    "CarrosFotos/car_touro.jpg",
-    "TardeFotos/tar_sorriso.jpg",
-    "ForzaFotos/game_29.jpg",
-    "capa_retrato.jpg",
-    "RetratosFotos/ret_gu_sol.jpg",
-    "ArquiteturaFotos/arq_luzes_que_trazem_noticias.jpg"
+    "ForzaFotos/game_35.jpg",
+    "ForzaFotos/game_32.jpg",
+    "RetratosFotos/ret_ibiuna_olhar.jpg",
+    "MemoriasFotos/mem_historias_do_passado.jpg",
+    "NaturezaFotos/nat_a_beleza_que_nao_precisa_da_escuridao.jpg"
   ],
   "categorias": [
     {
@@ -36,169 +77,225 @@
           "arquivo": "RetratosFotos/ret_ibiuna_carro_azul.jpg",
           "titulo": "Tarde em Ibiúna — descalço no quintal",
           "w": 1080,
-          "h": 1350
+          "h": 1350,
+          "desde": "2026-12-31",
+          "cor": "#44573d"
         },
         {
           "arquivo": "RetratosFotos/ret_ibiuna_olhar.jpg",
           "titulo": "Tarde em Ibiúna — olhar sério",
           "w": 900,
-          "h": 1350
+          "h": 1350,
+          "desde": "2026-12-31",
+          "cor": "#204463"
         },
         {
           "arquivo": "RetratosFotos/ret_ibiuna_mao.jpg",
           "titulo": "Tarde em Ibiúna — mão na lente",
           "w": 900,
-          "h": 1350
+          "h": 1350,
+          "desde": "2026-12-31",
+          "cor": "#799569"
         },
         {
           "arquivo": "RetratosFotos/ret_filomena_jardim.jpg",
           "titulo": "Sessão Filomena — entre as palmeiras",
           "w": 900,
-          "h": 1350
+          "h": 1350,
+          "desde": "2026-12-31",
+          "cor": "#7d9a62"
         },
         {
           "arquivo": "RetratosFotos/ret_filomena_sorriso.jpg",
           "titulo": "Sessão Filomena — sorriso de perto",
           "w": 900,
-          "h": 1350
+          "h": 1350,
+          "desde": "2026-12-31",
+          "cor": "#ac886a"
         },
         {
           "arquivo": "RetratosFotos/ret_filomena_ceu.jpg",
           "titulo": "Sessão Filomena — olhos no céu",
           "w": 900,
-          "h": 1350
+          "h": 1350,
+          "desde": "2026-12-31",
+          "cor": "#848e68"
         },
         {
           "arquivo": "RetratosFotos/ret_filomena_orquidea.jpg",
           "titulo": "Sessão Filomena — com a orquídea",
           "w": 900,
-          "h": 1350
+          "h": 1350,
+          "desde": "2026-12-31",
+          "cor": "#c39f80"
         },
         {
           "arquivo": "RetratosFotos/ret_filomena_sentada.jpg",
           "titulo": "Sessão Filomena — sem pressa",
           "w": 900,
-          "h": 1350
+          "h": 1350,
+          "desde": "2026-12-31",
+          "cor": "#c4a78b"
         },
         {
           "arquivo": "RetratosFotos/ret_filomena_galhos.jpg",
           "titulo": "Sessão Filomena — sob os galhos",
           "w": 900,
-          "h": 1350
+          "h": 1350,
+          "desde": "2026-12-31",
+          "cor": "#83966f"
         },
         {
           "arquivo": "RetratosFotos/ret_filomena_luz.jpg",
           "titulo": "Sessão Filomena — luz de fim de tarde",
           "w": 900,
-          "h": 1350
+          "h": 1350,
+          "desde": "2026-12-31",
+          "cor": "#a88f73"
         },
         {
           "arquivo": "RetratosFotos/ret_o_silencio_dele_falou_alto.jpg",
           "titulo": "O silêncio dele falou alto",
           "w": 859,
-          "h": 1210
+          "h": 1210,
+          "desde": "2026-09-28",
+          "cor": "#263c37"
         },
         {
           "arquivo": "RetratosFotos/ret_entre_um_turno_e_outro.jpg",
           "titulo": "Entre um turno e outro",
           "w": 906,
-          "h": 1210
+          "h": 1210,
+          "desde": "2026-09-28",
+          "cor": "#3b5376"
         },
         {
           "arquivo": "RetratosFotos/ret_riso_de_aniversario.jpg",
           "titulo": "Riso de aniversário",
           "w": 1536,
-          "h": 1920
+          "h": 1920,
+          "desde": "2026-09-28",
+          "cor": "#5a2e29"
         },
         {
           "arquivo": "RetratosFotos/ret_mesa_do_bolo.jpg",
           "titulo": "A mesa do bolo",
           "w": 1536,
-          "h": 1920
+          "h": 1920,
+          "desde": "2026-09-28",
+          "cor": "#1b1b1b"
         },
         {
           "arquivo": "RetratosFotos/ret_dois_senhores.jpg",
           "titulo": "Uma noite familiar",
           "w": 1536,
-          "h": 1920
+          "h": 1920,
+          "desde": "2026-09-28",
+          "cor": "#210800"
         },
         {
           "arquivo": "RetratosFotos/ret_passos_que_carregam_historias.jpg",
           "titulo": "Passos que carregam histórias",
           "w": 1080,
-          "h": 1350
+          "h": 1350,
+          "desde": "2026-09-28",
+          "cor": "#2e4e66"
         },
         {
           "arquivo": "RetratosFotos/ret_tedio.jpg",
           "titulo": "Tédio de shopping",
           "w": 849,
-          "h": 566
+          "h": 566,
+          "desde": "2026-09-28",
+          "cor": "#855b31"
         },
         {
           "arquivo": "RetratosFotos/ret_pela_fresta.jpg",
           "titulo": "Pela fresta",
           "w": 1080,
-          "h": 720
+          "h": 720,
+          "desde": "2026-09-28",
+          "cor": "#703b14"
         },
         {
           "arquivo": "RetratosFotos/ret_pensando_bem.jpg",
           "titulo": "Pensando bem",
           "w": 849,
-          "h": 566
+          "h": 566,
+          "desde": "2026-09-28",
+          "cor": "#996b33"
         },
         {
           "arquivo": "RetratosFotos/ret_riso_contido.jpg",
           "titulo": "Riso contido",
           "w": 900,
-          "h": 1350
+          "h": 1350,
+          "desde": "2026-09-28",
+          "cor": "#603e26"
         },
         {
           "arquivo": "RetratosFotos/ret_escadaria.jpg",
           "titulo": "Retrato urbano",
           "w": 929,
-          "h": 1239
+          "h": 1239,
+          "desde": "2026-09-28",
+          "cor": "#4d646b"
         },
         {
           "arquivo": "RetratosFotos/ret_gu.jpg",
           "titulo": "Retrato do meu irmão",
           "w": 951,
-          "h": 1098
+          "h": 1098,
+          "desde": "2026-03-09",
+          "cor": "#914747"
         },
         {
           "arquivo": "RetratosFotos/ret_gu_sol.jpg",
           "titulo": "Meu irmão e o sol",
           "w": 1920,
-          "h": 1280
+          "h": 1280,
+          "desde": "2026-03-09",
+          "cor": "#887200"
         },
         {
           "arquivo": "RetratosFotos/ret_gu_bw2.jpg",
           "titulo": "Retrato em preto e branco",
           "w": 728,
-          "h": 566
+          "h": 566,
+          "desde": "2026-03-09",
+          "cor": "#606060"
         },
         {
           "arquivo": "RetratosFotos/ret_pai_bw.jpg",
           "titulo": "Meu pai em preto e branco",
           "w": 1292,
-          "h": 1724
+          "h": 1724,
+          "desde": "2026-03-09",
+          "cor": "#6f6f6f"
         },
         {
           "arquivo": "RetratosFotos/ret_gut5i.jpg",
           "titulo": "Primeiro retrato em nova qualidade",
           "w": 1280,
-          "h": 1920
+          "h": 1920,
+          "desde": "2026-03-09",
+          "cor": "#c94d57"
         },
         {
           "arquivo": "RetratosFotos/ret_gu_bw.jpg",
           "titulo": "Meu irmão em preto e branco",
           "w": 1920,
-          "h": 1440
+          "h": 1440,
+          "desde": "2026-03-09",
+          "cor": "#828282"
         },
         {
           "arquivo": "capa_retrato.jpg",
           "titulo": "O silêncio das notícias",
           "w": 1440,
-          "h": 1920
+          "h": 1920,
+          "desde": "2026-03-09",
+          "cor": "#253f05"
         }
       ]
     },
@@ -215,85 +312,113 @@
           "arquivo": "ResenhaFotos/res_lingua_de_fora.jpg",
           "titulo": "Língua de fora",
           "w": 900,
-          "h": 1350
+          "h": 1350,
+          "desde": "2026-09-28",
+          "cor": "#578967"
         },
         {
           "arquivo": "ResenhaFotos/res_segredo.jpg",
           "titulo": "Segredo",
           "w": 900,
-          "h": 1350
+          "h": 1350,
+          "desde": "2026-09-28",
+          "cor": "#2f1904"
         },
         {
           "arquivo": "ResenhaFotos/res_esse_e_meu.jpg",
           "titulo": "Esse aqui é meu",
           "w": 849,
-          "h": 566
+          "h": 566,
+          "desde": "2026-09-28",
+          "cor": "#6b4819"
         },
         {
           "arquivo": "ResenhaFotos/res_olhar.jpg",
           "titulo": "Olhar direto",
           "w": 900,
-          "h": 1350
+          "h": 1350,
+          "desde": "2026-09-28",
+          "cor": "#301800"
         },
         {
           "arquivo": "ResenhaFotos/res_careta.jpg",
           "titulo": "Careta a dois",
           "w": 1012,
-          "h": 1350
+          "h": 1350,
+          "desde": "2026-09-28",
+          "cor": "#3f2a14"
         },
         {
           "arquivo": "ResenhaFotos/res_lingua.jpg",
           "titulo": "Sem vergonha nenhuma",
           "w": 994,
-          "h": 1350
+          "h": 1350,
+          "desde": "2026-09-28",
+          "cor": "#38331a"
         },
         {
           "arquivo": "ResenhaFotos/res_atitude.jpg",
           "titulo": "Atitude",
           "w": 900,
-          "h": 1350
+          "h": 1350,
+          "desde": "2026-09-28",
+          "cor": "#185e4b"
         },
         {
           "arquivo": "ResenhaFotos/res_luz_azul.jpg",
           "titulo": "Luz azul",
           "w": 849,
-          "h": 566
+          "h": 566,
+          "desde": "2026-09-28",
+          "cor": "#00142d"
         },
         {
           "arquivo": "ResenhaFotos/res_olho_de_peixe.jpg",
           "titulo": "Olho de peixe",
           "w": 849,
-          "h": 566
+          "h": 566,
+          "desde": "2026-09-28",
+          "cor": "#7b4a20"
         },
         {
           "arquivo": "ResenhaFotos/res_perto.jpg",
           "titulo": "Perto demais",
           "w": 849,
-          "h": 566
+          "h": 566,
+          "desde": "2026-09-28",
+          "cor": "#913c1b"
         },
         {
           "arquivo": "ResenhaFotos/res_carta.jpg",
           "titulo": "A carta rara",
           "w": 900,
-          "h": 1350
+          "h": 1350,
+          "desde": "2026-09-28",
+          "cor": "#422308"
         },
         {
           "arquivo": "ResenhaFotos/res_beijo.jpg",
           "titulo": "Beijo no corredor",
           "w": 900,
-          "h": 1350
+          "h": 1350,
+          "desde": "2026-09-28",
+          "cor": "#523813"
         },
         {
           "arquivo": "ResenhaFotos/res_mae_filho.jpg",
           "titulo": "Mãe e filho",
           "w": 900,
-          "h": 1350
+          "h": 1350,
+          "desde": "2026-09-28",
+          "cor": "#713e20"
         },
         {
           "arquivo": "ResenhaFotos/res_canto_de_olho.jpg",
           "titulo": "De canto de olho",
           "w": 900,
-          "h": 1350
+          "h": 1350,
+          "desde": "2026-09-28",
+          "cor": "#623a1f"
         }
       ]
     },
@@ -310,61 +435,81 @@
           "arquivo": "TardeFotos/tar_descalco.jpg",
           "titulo": "Descalço na quadra",
           "w": 1536,
-          "h": 1920
+          "h": 1920,
+          "desde": "2026-09-28",
+          "cor": "#88755b"
         },
         {
           "arquivo": "TardeFotos/tar_marcacao.jpg",
           "titulo": "Marcação",
           "w": 1536,
-          "h": 1920
+          "h": 1920,
+          "desde": "2026-09-28",
+          "cor": "#806346"
         },
         {
           "arquivo": "TardeFotos/tar_chute.jpg",
           "titulo": "O chute",
           "w": 1280,
-          "h": 1920
+          "h": 1920,
+          "desde": "2026-09-28",
+          "cor": "#4e4526"
         },
         {
           "arquivo": "TardeFotos/tar_goleiro.jpg",
           "titulo": "O goleiro",
           "w": 1536,
-          "h": 1920
+          "h": 1920,
+          "desde": "2026-09-28",
+          "cor": "#3e2c17"
         },
         {
           "arquivo": "TardeFotos/tar_sorriso.jpg",
           "titulo": "11/04 foi seu aniversário, pai",
           "w": 1280,
-          "h": 1920
+          "h": 1920,
+          "desde": "2026-09-28",
+          "cor": "#133370"
         },
         {
           "arquivo": "TardeFotos/tar_cafune.jpg",
           "titulo": "Cafuné",
           "w": 1280,
-          "h": 1920
+          "h": 1920,
+          "desde": "2026-09-28",
+          "cor": "#224682"
         },
         {
           "arquivo": "TardeFotos/tar_gole.jpg",
           "titulo": "Um gole d’água",
           "w": 1280,
-          "h": 1920
+          "h": 1920,
+          "desde": "2026-09-28",
+          "cor": "#29508b"
         },
         {
           "arquivo": "TardeFotos/tar_cuidado.jpg",
           "titulo": "Cuidado",
           "w": 1280,
-          "h": 1920
+          "h": 1920,
+          "desde": "2026-09-28",
+          "cor": "#183870"
         },
         {
           "arquivo": "TardeFotos/tar_olhar_distante.jpg",
           "titulo": "Olhar distante",
           "w": 1280,
-          "h": 1920
+          "h": 1920,
+          "desde": "2026-09-28",
+          "cor": "#153872"
         },
         {
           "arquivo": "TardeFotos/tar_fim_de_tarde.jpg",
           "titulo": "Quando o sol vai embora",
           "w": 1280,
-          "h": 1920
+          "h": 1920,
+          "desde": "2026-09-28",
+          "cor": "#244782"
         }
       ]
     },
@@ -381,175 +526,233 @@
           "arquivo": "ArquiteturaFotos/apenas um lugar.jpg",
           "titulo": "Apenas mais um assento",
           "w": 755,
-          "h": 566
+          "h": 566,
+          "desde": "2026-10-04",
+          "cor": "#080100"
         },
         {
           "arquivo": "ArquiteturaFotos/homem em seu caminhao.jpg",
           "titulo": "Homem em seu caminhão",
           "w": 755,
-          "h": 566
+          "h": 566,
+          "desde": "2026-10-04",
+          "cor": "#0e0e0e"
         },
         {
           "arquivo": "ArquiteturaFotos/arq_o_ultimo_suspiro_do_dia.jpg",
           "titulo": "O último suspiro do dia",
           "w": 907,
-          "h": 1211
+          "h": 1211,
+          "desde": "2026-09-28",
+          "cor": "#523500"
         },
         {
           "arquivo": "ArquiteturaFotos/arq_luzes_que_trazem_noticias.jpg",
           "titulo": "Luzes que trazem notícias",
           "w": 653,
-          "h": 489
+          "h": 489,
+          "desde": "2026-09-28",
+          "cor": "#221921"
         },
         {
           "arquivo": "ArquiteturaFotos/arq_alguem_estava_acordado.jpg",
           "titulo": "Alguém estava acordado",
           "w": 907,
-          "h": 1211
+          "h": 1211,
+          "desde": "2026-09-28",
+          "cor": "#39455c"
         },
         {
           "arquivo": "ArquiteturaFotos/arq_ate_o_silencio_tem_cor.jpg",
           "titulo": "Até o silêncio tem cor",
           "w": 944,
-          "h": 1350
+          "h": 1350,
+          "desde": "2026-09-28",
+          "cor": "#98bedc"
         },
         {
           "arquivo": "ArquiteturaFotos/arq_um_bom_dia_para_fotografar.jpg",
           "titulo": "Um bom dia para fotografar",
           "w": 913,
-          "h": 1211
+          "h": 1211,
+          "desde": "2026-09-28",
+          "cor": "#7f5d46"
         },
         {
           "arquivo": "ArquiteturaFotos/arq_predio_antigo_nova_perspectiva.jpg",
           "titulo": "Prédio antigo, nova perspectiva",
           "w": 907,
-          "h": 1211
+          "h": 1211,
+          "desde": "2026-09-28",
+          "cor": "#1d64b6"
         },
         {
           "arquivo": "ArquiteturaFotos/arq_predio_antigo_nova_perspectiva_ii.jpg",
           "titulo": "Prédio antigo, nova perspectiva II",
           "w": 907,
-          "h": 1211
+          "h": 1211,
+          "desde": "2026-09-28",
+          "cor": "#1558a6"
         },
         {
           "arquivo": "ArquiteturaFotos/arq_apenas_um_banco_de_madeira.jpg",
           "titulo": "Apenas um banco de madeira",
           "w": 881,
-          "h": 1211
+          "h": 1211,
+          "desde": "2026-09-28",
+          "cor": "#b38361"
         },
         {
           "arquivo": "ArquiteturaFotos/arq_as_vezes_a_alegria_esta_perto_e_so_obser.jpg",
           "titulo": "Às vezes a alegria está perto, é só observar",
           "w": 764,
-          "h": 476
+          "h": 476,
+          "desde": "2026-09-28",
+          "cor": "#6a491e"
         },
         {
           "arquivo": "ArquiteturaFotos/arq_sombra_na_esquina.jpg",
           "titulo": "Sombra na esquina",
           "w": 1920,
-          "h": 1920
+          "h": 1920,
+          "desde": "2026-09-28",
+          "cor": "#88a1b7"
         },
         {
           "arquivo": "ArquiteturaFotos/arq_luzes_da_avenida.jpg",
           "titulo": "Luzes da avenida",
           "w": 1038,
-          "h": 1037
+          "h": 1037,
+          "desde": "2026-09-28",
+          "cor": "#291915"
         },
         {
           "arquivo": "ArquiteturaFotos/arq_trabalho_no_alto.jpg",
           "titulo": "Trabalho no alto",
           "w": 1080,
-          "h": 1920
+          "h": 1920,
+          "desde": "2026-09-28",
+          "cor": "#547a9e"
         },
         {
           "arquivo": "ArquiteturaFotos/arq_santo_perfil.jpg",
           "titulo": "O santo de perfil",
           "w": 907,
-          "h": 1211
+          "h": 1211,
+          "desde": "2026-09-28",
+          "cor": "#b0a489"
         },
         {
           "arquivo": "ArquiteturaFotos/arq_praca.jpg",
           "titulo": "Quantas histórias podem ter uma única vida?",
           "w": 968,
-          "h": 904
+          "h": 904,
+          "desde": "2026-09-28",
+          "cor": "#586e56"
         },
         {
           "arquivo": "ArquiteturaFotos/arq_escadas.jpg",
           "titulo": "Escadas gastas por passos que já não vemos",
           "w": 1012,
-          "h": 1349
+          "h": 1349,
+          "desde": "2026-09-28",
+          "cor": "#707070"
         },
         {
           "arquivo": "ArquiteturaFotos/arq_sinal_aberto.jpg",
           "titulo": "Sinal aberto",
           "w": 1406,
-          "h": 1758
+          "h": 1758,
+          "desde": "2026-09-28",
+          "cor": "#363636"
         },
         {
           "arquivo": "ArquiteturaFotos/arq_placa.jpg",
           "titulo": "Devagar",
           "w": 871,
-          "h": 1211
+          "h": 1211,
+          "desde": "2026-09-28",
+          "cor": "#6d6a41"
         },
         {
           "arquivo": "ArquiteturaFotos/arq_santo.jpg",
           "titulo": "Para lembrar de um grande homem",
           "w": 814,
-          "h": 1211
+          "h": 1211,
+          "desde": "2026-03-13",
+          "cor": "#b9a172"
         },
         {
           "arquivo": "ArquiteturaFotos/arq_shopping.jpg",
           "titulo": "Um dia com a família",
           "w": 907,
-          "h": 1211
+          "h": 1211,
+          "desde": "2026-03-13",
+          "cor": "#5f7668"
         },
         {
           "arquivo": "ArquiteturaFotos/arq_lojinha.jpg",
           "titulo": "Fotografia à venda",
           "w": 955,
-          "h": 1083
+          "h": 1083,
+          "desde": "2026-03-13",
+          "cor": "#5c6f86"
         },
         {
           "arquivo": "ArquiteturaFotos/arq_igreja_sorocaba.jpg",
           "titulo": "O tempo corrói a matéria. A imagem preserva a memória.",
           "w": 907,
-          "h": 1211
+          "h": 1211,
+          "desde": "2026-03-09",
+          "cor": "#709ab3"
         },
         {
           "arquivo": "ArquiteturaFotos/Arq_Igreja.JPG",
           "titulo": "A igreja, de outro olhar",
           "w": 1440,
-          "h": 1920
+          "h": 1920,
+          "desde": "2026-03-09",
+          "cor": "#4f4535"
         },
         {
           "arquivo": "ArquiteturaFotos/arq_anjo.jpg",
           "titulo": "Anjo em Sorocaba",
           "w": 941,
-          "h": 1203
+          "h": 1203,
+          "desde": "2026-03-09",
+          "cor": "#4c9cbc"
         },
         {
           "arquivo": "ArquiteturaFotos/arq_casa.jpg",
           "titulo": "Janelas contam histórias",
           "w": 458,
-          "h": 561
+          "h": 561,
+          "desde": "2026-03-09",
+          "cor": "#8d5a3c"
         },
         {
           "arquivo": "ArquiteturaFotos/arq_porta.jpg",
           "titulo": "Porta em meio à natureza",
           "w": 413,
-          "h": 561
+          "h": 561,
+          "desde": "2026-03-09",
+          "cor": "#48764b"
         },
         {
           "arquivo": "ArquiteturaFotos/arq_chamine.jpg",
           "titulo": "Chaminé ao pôr do sol",
           "w": 803,
-          "h": 1210
+          "h": 1210,
+          "desde": "2026-03-09",
+          "cor": "#7a4100"
         },
         {
           "arquivo": "ArquiteturaFotos/arq_poste.jpg",
           "titulo": "Uma luz na escuridão",
           "w": 894,
-          "h": 1211
+          "h": 1211,
+          "desde": "2026-03-09",
+          "cor": "#13250c"
         }
       ]
     },
@@ -566,49 +769,65 @@
           "arquivo": "MemoriasFotos/mem_historias_do_passado.jpg",
           "titulo": "Histórias do passado",
           "w": 928,
-          "h": 1787
+          "h": 1787,
+          "desde": "2026-09-28",
+          "cor": "#547392"
         },
         {
           "arquivo": "MemoriasFotos/mem_historias_do_passado_ii.jpg",
           "titulo": "Histórias do passado II",
           "w": 1080,
-          "h": 1620
+          "h": 1620,
+          "desde": "2026-09-28",
+          "cor": "#586879"
         },
         {
           "arquivo": "MemoriasFotos/mem_sofa.jpg",
           "titulo": "Onde uma família se reunia",
           "w": 1043,
-          "h": 1854
+          "h": 1854,
+          "desde": "2026-09-28",
+          "cor": "#815a5b"
         },
         {
           "arquivo": "MemoriasFotos/mem_banco.jpg",
           "titulo": "Onde se contavam histórias",
           "w": 1080,
-          "h": 1920
+          "h": 1920,
+          "desde": "2026-09-28",
+          "cor": "#78684c"
         },
         {
           "arquivo": "MemoriasFotos/mem_xicara.jpg",
           "titulo": "Velha xícara em uma velha casa",
           "w": 1058,
-          "h": 1880
+          "h": 1880,
+          "desde": "2026-09-28",
+          "cor": "#445751"
         },
         {
           "arquivo": "MemoriasFotos/mem_flores.jpg",
           "titulo": "Antigos amores",
           "w": 1050,
-          "h": 1895
+          "h": 1895,
+          "desde": "2026-09-28",
+          "cor": "#441f21"
         },
         {
           "arquivo": "MemoriasFotos/mem_medalha.jpg",
           "titulo": "Vitória gravada no metal",
           "w": 977,
-          "h": 1738
+          "h": 1738,
+          "desde": "2026-09-28",
+          "cor": "#5a5a44"
         },
         {
           "arquivo": "MemoriasFotos/mem_trofeu.jpg",
           "titulo": "Uma antiga vitória abandonada",
           "w": 875,
-          "h": 1556
+          "h": 1556,
+          "desde": "2026-09-28",
+          "cor": "#726a4a"
         }
       ]
     },
@@ -625,97 +844,129 @@
           "arquivo": "NaturezaFotos/nat_ibiuna_pano.jpg",
           "titulo": "Tarde em Ibiúna — pano ao vento",
           "w": 1080,
-          "h": 1350
+          "h": 1350,
+          "desde": "2026-12-31",
+          "cor": "#bbdde9"
         },
         {
           "arquivo": "NaturezaFotos/nat_ibiuna_cds.jpg",
           "titulo": "Tarde em Ibiúna — CDs no jardim",
           "w": 900,
-          "h": 1350
+          "h": 1350,
+          "desde": "2026-12-31",
+          "cor": "#425723"
         },
         {
           "arquivo": "NaturezaFotos/nat_ibiuna_vasos.jpg",
           "titulo": "Tarde em Ibiúna — vasos no cavalete",
           "w": 900,
-          "h": 1350
+          "h": 1350,
+          "desde": "2026-12-31",
+          "cor": "#476142"
         },
         {
           "arquivo": "NaturezaFotos/nat_clareira_na_mata.jpg",
           "titulo": "Clareira na mata",
           "w": 1440,
-          "h": 1920
+          "h": 1920,
+          "desde": "2026-09-28",
+          "cor": "#204f1f"
         },
         {
           "arquivo": "NaturezaFotos/nat_a_natureza_tambem_consome.jpg",
           "titulo": "A natureza também consome",
           "w": 431,
-          "h": 576
+          "h": 576,
+          "desde": "2026-09-28",
+          "cor": "#627f65"
         },
         {
           "arquivo": "NaturezaFotos/nat_arvore_magica.jpg",
           "titulo": "Uma árvore mágica — São Paulo",
           "w": 754,
-          "h": 566
+          "h": 566,
+          "desde": "2026-09-28",
+          "cor": "#202f0c"
         },
         {
           "arquivo": "NaturezaFotos/nat_a_natureza_e_bela.jpg",
           "titulo": "A natureza é bela",
           "w": 1012,
-          "h": 1349
+          "h": 1349,
+          "desde": "2026-09-28",
+          "cor": "#303e0a"
         },
         {
           "arquivo": "NaturezaFotos/nat_lua_sobre_o_morro.jpg",
           "titulo": "Lua sobre o morro",
           "w": 1528,
-          "h": 1528
+          "h": 1528,
+          "desde": "2026-09-28",
+          "cor": "#1c2842"
         },
         {
           "arquivo": "NaturezaFotos/nat_a_beleza_que_nao_precisa_da_escuridao.jpg",
           "titulo": "A beleza que não precisa da escuridão",
           "w": 907,
-          "h": 1211
+          "h": 1211,
+          "desde": "2026-09-28",
+          "cor": "#3e89e7"
         },
         {
           "arquivo": "NaturezaFotos/nat_o_coracao_da_natureza_sangra_o_tempo_tod.jpg",
           "titulo": "O coração da natureza sangra o tempo todo",
           "w": 907,
-          "h": 1211
+          "h": 1211,
+          "desde": "2026-09-28",
+          "cor": "#5d0b07"
         },
         {
           "arquivo": "NaturezaFotos/nat_estrada.jpg",
           "titulo": "Estrada entre os morros",
           "w": 1920,
-          "h": 1280
+          "h": 1280,
+          "desde": "2026-09-28",
+          "cor": "#2f3315"
         },
         {
           "arquivo": "NaturezaFotos/nat_ixora_vermelha.jpg",
           "titulo": "Ixora vermelha",
           "w": 1012,
-          "h": 1349
+          "h": 1349,
+          "desde": "2026-09-28",
+          "cor": "#243a23"
         },
         {
           "arquivo": "NaturezaFotos/nat_ixora_anoitecer.jpg",
           "titulo": "Ixora ao anoitecer",
           "w": 1012,
-          "h": 1349
+          "h": 1349,
+          "desde": "2026-09-28",
+          "cor": "#274315"
         },
         {
           "arquivo": "NaturezaFotos/nat_anturios.jpg",
           "titulo": "Antúrios no quintal",
           "w": 1280,
-          "h": 1920
+          "h": 1920,
+          "desde": "2026-09-28",
+          "cor": "#6e6b1d"
         },
         {
           "arquivo": "NaturezaFotos/nat_folhas.jpg",
           "titulo": "O chão do outono",
           "w": 907,
-          "h": 1211
+          "h": 1211,
+          "desde": "2026-09-28",
+          "cor": "#4c311f"
         },
         {
           "arquivo": "NaturezaFotos/nat_lago.JPG",
           "titulo": "Lago tranquilo ao entardecer",
           "w": 1080,
-          "h": 1920
+          "h": 1920,
+          "desde": "2026-03-09",
+          "cor": "#727d51"
         }
       ]
     },
@@ -732,121 +983,161 @@
           "arquivo": "AnimaisFotos/ani_ibiuna_papagaio.jpg",
           "titulo": "Tarde em Ibiúna — papagaio",
           "w": 900,
-          "h": 1350
+          "h": 1350,
+          "desde": "2026-12-31",
+          "cor": "#4e4f0e"
         },
         {
           "arquivo": "AnimaisFotos/ani_ibiuna_cachorro.jpg",
           "titulo": "Tarde em Ibiúna — sesta na grama",
           "w": 1006,
-          "h": 566
+          "h": 566,
+          "desde": "2026-12-31",
+          "cor": "#618858"
         },
         {
           "arquivo": "AnimaisFotos/ani_ibiuna_galinha.jpg",
           "titulo": "Tarde em Ibiúna — galinha entre as tábuas",
           "w": 1080,
-          "h": 1350
+          "h": 1350,
+          "desde": "2026-12-31",
+          "cor": "#ad7957"
         },
         {
           "arquivo": "AnimaisFotos/ani_ibiuna_galinha_preta.jpg",
           "titulo": "Tarde em Ibiúna — galinha preta",
           "w": 1080,
-          "h": 1350
+          "h": 1350,
+          "desde": "2026-12-31",
+          "cor": "#482908"
         },
         {
           "arquivo": "AnimaisFotos/ani_ibiuna_abelhas.jpg",
           "titulo": "Tarde em Ibiúna — abelhas na entrada",
           "w": 1080,
-          "h": 1350
+          "h": 1350,
+          "desde": "2026-12-31",
+          "cor": "#402819"
         },
         {
           "arquivo": "AnimaisFotos/ani_bem_te_vi_no_muro.jpg",
           "titulo": "Velho pássaro pensa sobre a vida",
           "w": 1440,
-          "h": 1920
+          "h": 1920,
+          "desde": "2026-09-28",
+          "cor": "#75818e"
         },
         {
           "arquivo": "AnimaisFotos/ani_a_beleza_da_natureza_e_o_verde.jpg",
           "titulo": "A beleza da natureza é o verde",
           "w": 1440,
-          "h": 1920
+          "h": 1920,
+          "desde": "2026-09-28",
+          "cor": "#52852c"
         },
         {
           "arquivo": "AnimaisFotos/ani_o_pequeno_membro_da_familia.jpg",
           "titulo": "O pequeno membro da família",
           "w": 907,
-          "h": 1211
+          "h": 1211,
+          "desde": "2026-09-28",
+          "cor": "#31513a"
         },
         {
           "arquivo": "AnimaisFotos/ani_passaros_num_dia_de_chuva.jpg",
           "titulo": "Pássaros num dia de chuva",
           "w": 1440,
-          "h": 1920
+          "h": 1920,
+          "desde": "2026-09-28",
+          "cor": "#425453"
         },
         {
           "arquivo": "AnimaisFotos/ani_casal_de_passaros.jpg",
           "titulo": "Casal de pássaros",
           "w": 944,
-          "h": 1176
+          "h": 1176,
+          "desde": "2026-09-28",
+          "cor": "#2e63aa"
         },
         {
           "arquivo": "AnimaisFotos/ani_borboleta.jpg",
           "titulo": "Belezas da natureza",
           "w": 1536,
-          "h": 1920
+          "h": 1920,
+          "desde": "2026-09-28",
+          "cor": "#5e7447"
         },
         {
           "arquivo": "AnimaisFotos/ani_amora.jpg",
           "titulo": "Amora sorrindo",
           "w": 1920,
-          "h": 1440
+          "h": 1440,
+          "desde": "2026-09-28",
+          "cor": "#684c47"
         },
         {
           "arquivo": "AnimaisFotos/ani_passarinho.jpg",
           "titulo": "Pequeno pássaro se alimentando",
           "w": 1440,
-          "h": 1920
+          "h": 1920,
+          "desde": "2026-09-28",
+          "cor": "#5b7a41"
         },
         {
           "arquivo": "AnimaisFotos/ani_beijaflor.jpg",
           "titulo": "Beija-flor",
           "w": 444,
-          "h": 594
+          "h": 594,
+          "desde": "2026-09-28",
+          "cor": "#69869b"
         },
         {
           "arquivo": "AnimaisFotos/ani_passaro_ceu.jpg",
           "titulo": "Pequeno pássaro observa o céu",
           "w": 907,
-          "h": 1211
+          "h": 1211,
+          "desde": "2026-09-28",
+          "cor": "#5a6b76"
         },
         {
           "arquivo": "AnimaisFotos/ani_passaros.jpg",
           "titulo": "Floresta de concreto",
           "w": 1440,
-          "h": 1920
+          "h": 1920,
+          "desde": "2026-09-28",
+          "cor": "#d5c6a9"
         },
         {
           "arquivo": "AnimaisFotos/ani_pombo_bw.jpg",
           "titulo": "Asas urbanas",
           "w": 1440,
-          "h": 1920
+          "h": 1920,
+          "desde": "2026-09-28",
+          "cor": "#858587"
         },
         {
           "arquivo": "AnimaisFotos/ani_pombo_solitario.jpg",
           "titulo": "Pássaro solitário",
           "w": 859,
-          "h": 1210
+          "h": 1210,
+          "desde": "2026-09-28",
+          "cor": "#7b7c7a"
         },
         {
           "arquivo": "AnimaisFotos/ani_passaro_solitario.jpg",
           "titulo": "Pequeno e só",
           "w": 419,
-          "h": 592
+          "h": 592,
+          "desde": "2026-09-28",
+          "cor": "#6d8ebb"
         },
         {
           "arquivo": "AnimaisFotos/ani_aranha.jpg",
           "titulo": "O predador silencioso",
           "w": 941,
-          "h": 1257
+          "h": 1257,
+          "desde": "2026-09-28",
+          "cor": "#053703"
         }
       ]
     },
@@ -863,31 +1154,41 @@
           "arquivo": "CarrosFotos/car_ultima_entrega.jpg",
           "titulo": "A última entrega do dia",
           "w": 1280,
-          "h": 1920
+          "h": 1920,
+          "desde": "2026-09-28",
+          "cor": "#472701"
         },
         {
           "arquivo": "CarrosFotos/car_touro.jpg",
           "titulo": "O touro",
           "w": 900,
-          "h": 1350
+          "h": 1350,
+          "desde": "2026-09-28",
+          "cor": "#924e00"
         },
         {
           "arquivo": "CarrosFotos/car_bmw.jpg",
           "titulo": "BMW M sob as luzes",
           "w": 849,
-          "h": 566
+          "h": 566,
+          "desde": "2026-09-28",
+          "cor": "#410000"
         },
         {
           "arquivo": "CarrosFotos/car_gallardo.jpg",
           "titulo": "Lamborghini Gallardo",
           "w": 849,
-          "h": 566
+          "h": 566,
+          "desde": "2026-09-28",
+          "cor": "#3e1100"
         },
         {
           "arquivo": "CarrosFotos/car_farois.jpg",
           "titulo": "Faróis na curva",
           "w": 900,
-          "h": 1350
+          "h": 1350,
+          "desde": "2026-09-28",
+          "cor": "#1f1608"
         }
       ]
     },
@@ -905,325 +1206,433 @@
           "arquivo": "ForzaFotos/game_01.jpg",
           "titulo": "Pôr do sol no campo",
           "w": 1916,
-          "h": 1036
+          "h": 1036,
+          "desde": "2026-09-28",
+          "cor": "#87550f"
         },
         {
           "arquivo": "ForzaFotos/game_29.jpg",
           "titulo": "Varal ao pôr do sol",
           "w": 1920,
-          "h": 800
+          "h": 800,
+          "desde": "2026-09-28",
+          "cor": "#793407"
         },
         {
           "arquivo": "ForzaFotos/game_03.jpg",
           "titulo": "Viatura no mato",
           "w": 1916,
-          "h": 1036
+          "h": 1036,
+          "desde": "2026-09-28",
+          "cor": "#43290a"
         },
         {
           "arquivo": "ForzaFotos/game_10.jpg",
           "titulo": "Janela azul",
           "w": 1916,
-          "h": 800
+          "h": 800,
+          "desde": "2026-09-28",
+          "cor": "#16303d"
         },
         {
           "arquivo": "ForzaFotos/game_30.jpg",
           "titulo": "Janela, em preto e branco",
           "w": 1920,
-          "h": 800
+          "h": 800,
+          "desde": "2026-09-28",
+          "cor": "#050505"
         },
         {
           "arquivo": "ForzaFotos/game_11.jpg",
           "titulo": "Mão na cerca",
           "w": 1862,
-          "h": 800
+          "h": 800,
+          "desde": "2026-09-28",
+          "cor": "#3e3e3e"
         },
         {
           "arquivo": "ForzaFotos/game_02.jpg",
           "titulo": "Luz na poeira",
           "w": 1920,
-          "h": 1080
+          "h": 1080,
+          "desde": "2026-09-28",
+          "cor": "#0b0b0b"
         },
         {
           "arquivo": "ForzaFotos/game_05.jpg",
           "titulo": "Silêncio antes",
           "w": 1812,
-          "h": 1076
+          "h": 1076,
+          "desde": "2026-09-28",
+          "cor": "#030303"
         },
         {
           "arquivo": "ForzaFotos/game_09.jpg",
           "titulo": "Mira",
           "w": 1874,
-          "h": 1034
+          "h": 1034,
+          "desde": "2026-09-28",
+          "cor": "#282828"
         },
         {
           "arquivo": "ForzaFotos/game_16.jpg",
           "titulo": "Horizonte",
           "w": 1916,
-          "h": 800
+          "h": 800,
+          "desde": "2026-09-28",
+          "cor": "#1c1c1c"
         },
         {
           "arquivo": "ForzaFotos/game_14.jpg",
           "titulo": "Poça de luz",
           "w": 1839,
-          "h": 1076
+          "h": 1076,
+          "desde": "2026-09-28",
+          "cor": "#0b0b0b"
         },
         {
           "arquivo": "ForzaFotos/game_15.jpg",
           "titulo": "Feixes",
           "w": 1920,
-          "h": 1076
+          "h": 1076,
+          "desde": "2026-09-28",
+          "cor": "#101010"
         },
         {
           "arquivo": "ForzaFotos/game_28.jpg",
           "titulo": "Luz sobre a sucata",
           "w": 1920,
-          "h": 1080
+          "h": 1080,
+          "desde": "2026-09-28",
+          "cor": "#161718"
         },
         {
           "arquivo": "ForzaFotos/game_31.jpg",
           "titulo": "Cardume suspenso",
           "w": 1920,
-          "h": 1035
+          "h": 1035,
+          "desde": "2026-09-28",
+          "cor": "#292929"
         },
         {
           "arquivo": "ForzaFotos/game_08.jpg",
           "titulo": "Posto abandonado",
           "w": 1893,
-          "h": 800
+          "h": 800,
+          "desde": "2026-09-28",
+          "cor": "#321c08"
         },
         {
           "arquivo": "ForzaFotos/game_06.jpg",
           "titulo": "Névoa",
           "w": 1873,
-          "h": 1035
+          "h": 1035,
+          "desde": "2026-09-28",
+          "cor": "#224841"
         },
         {
           "arquivo": "ForzaFotos/game_26.jpg",
           "titulo": "Clareira",
           "w": 1920,
-          "h": 800
+          "h": 800,
+          "desde": "2026-09-28",
+          "cor": "#181105"
         },
         {
           "arquivo": "ForzaFotos/game_27.jpg",
           "titulo": "Vulto na mata",
           "w": 1920,
-          "h": 1034
+          "h": 1034,
+          "desde": "2026-09-28",
+          "cor": "#0c1e16"
         },
         {
           "arquivo": "ForzaFotos/game_13.jpg",
           "titulo": "Sala tomada pelo verde",
           "w": 1916,
-          "h": 1036
+          "h": 1036,
+          "desde": "2026-09-28",
+          "cor": "#313615"
         },
         {
           "arquivo": "ForzaFotos/game_18.jpg",
           "titulo": "Cesta esquecida",
           "w": 1042,
-          "h": 1076
+          "h": 1076,
+          "desde": "2026-09-28",
+          "cor": "#425537"
         },
         {
           "arquivo": "ForzaFotos/game_19.jpg",
           "titulo": "Refúgio",
           "w": 1639,
-          "h": 694
+          "h": 694,
+          "desde": "2026-09-28",
+          "cor": "#031406"
         },
         {
           "arquivo": "ForzaFotos/game_20.jpg",
           "titulo": "Mesa verde",
           "w": 1547,
-          "h": 693
+          "h": 693,
+          "desde": "2026-09-28",
+          "cor": "#0e2013"
         },
         {
           "arquivo": "ForzaFotos/game_23.jpg",
           "titulo": "Flores no escuro",
           "w": 1874,
-          "h": 1034
+          "h": 1034,
+          "desde": "2026-09-28",
+          "cor": "#1b172a"
         },
         {
           "arquivo": "ForzaFotos/game_22.jpg",
           "titulo": "Torre no amarelo",
           "w": 1920,
-          "h": 1080
+          "h": 1080,
+          "desde": "2026-09-28",
+          "cor": "#796d00"
         },
         {
           "arquivo": "ForzaFotos/game_25.jpg",
           "titulo": "O Templo",
           "w": 1920,
-          "h": 1080
+          "h": 1080,
+          "desde": "2026-09-28",
+          "cor": "#484000"
         },
         {
           "arquivo": "ForzaFotos/game_12.jpg",
           "titulo": "Roda-gigante ao longe",
           "w": 1875,
-          "h": 1034
+          "h": 1034,
+          "desde": "2026-09-28",
+          "cor": "#7d4500"
         },
         {
           "arquivo": "ForzaFotos/game_17.jpg",
           "titulo": "Luz no balcão",
           "w": 1916,
-          "h": 800
+          "h": 800,
+          "desde": "2026-09-28",
+          "cor": "#3a2215"
         },
         {
           "arquivo": "ForzaFotos/game_21.jpg",
           "titulo": "Conversa à meia-luz",
           "w": 1920,
-          "h": 694
+          "h": 694,
+          "desde": "2026-09-28",
+          "cor": "#2d0400"
         },
         {
           "arquivo": "ForzaFotos/game_04.jpg",
           "titulo": "Neon",
           "w": 1920,
-          "h": 1080
+          "h": 1080,
+          "desde": "2026-09-28",
+          "cor": "#142304"
         },
         {
           "arquivo": "ForzaFotos/game_07.jpg",
           "titulo": "Quarto vermelho",
           "w": 1920,
-          "h": 1080
+          "h": 1080,
+          "desde": "2026-09-28",
+          "cor": "#380200"
         },
         {
           "arquivo": "ForzaFotos/game_32.jpg",
           "titulo": "Primeiros cliques em GTA VI — rastro violeta",
           "w": 1920,
-          "h": 1080
+          "h": 1080,
+          "desde": "2026-12-31",
+          "cor": "#2d244d"
         },
         {
           "arquivo": "ForzaFotos/game_33.jpg",
           "titulo": "Alguns cliques em Vice — entre os juncos",
           "w": 1920,
-          "h": 1035
+          "h": 1035,
+          "desde": "2026-12-31",
+          "cor": "#767452"
         },
         {
           "arquivo": "ForzaFotos/game_34.jpg",
           "titulo": "Alguns cliques em Vice — farol aceso",
           "w": 1920,
-          "h": 1080
+          "h": 1080,
+          "desde": "2026-12-31",
+          "cor": "#170b01"
         },
         {
           "arquivo": "ForzaFotos/game_35.jpg",
           "titulo": "Alguns cliques em Vice — fumaça e neon",
           "w": 1920,
-          "h": 1080
+          "h": 1080,
+          "desde": "2026-12-31",
+          "cor": "#4f2151"
         },
         {
           "arquivo": "ForzaFotos/game_36.jpg",
           "titulo": "Primeiros cliques em GTA VI — voando baixo",
           "w": 1920,
-          "h": 814
+          "h": 814,
+          "desde": "2026-12-31",
+          "cor": "#6c594a"
         },
         {
           "arquivo": "ForzaFotos/game_37.jpg",
           "titulo": "Alguns cliques em Vice — de olho no retrovisor",
           "w": 1920,
-          "h": 1106
+          "h": 1106,
+          "desde": "2026-12-31",
+          "cor": "#896f4f"
         },
         {
           "arquivo": "ForzaFotos/game_38.jpg",
           "titulo": "Alguns cliques em Vice — braço na janela",
           "w": 1920,
-          "h": 1106
+          "h": 1106,
+          "desde": "2026-12-31",
+          "cor": "#957f63"
         },
         {
           "arquivo": "ForzaFotos/game_39.jpg",
           "titulo": "Primeiros cliques em GTA VI — o vendedor de flores",
           "w": 1920,
-          "h": 814
+          "h": 814,
+          "desde": "2026-12-31",
+          "cor": "#2f1411"
         },
         {
           "arquivo": "ForzaFotos/game_40.jpg",
           "titulo": "Primeiros cliques em GTA VI — uma cerveja à sombra",
           "w": 1920,
-          "h": 1080
+          "h": 1080,
+          "desde": "2026-12-31",
+          "cor": "#30310c"
         },
         {
           "arquivo": "ForzaFotos/game_41.jpg",
           "titulo": "Primeiros cliques em GTA VI — jet ski ao entardecer",
           "w": 1920,
-          "h": 957
+          "h": 957,
+          "desde": "2026-12-31",
+          "cor": "#96806c"
         },
         {
           "arquivo": "ForzaFotos/game_42.jpg",
           "titulo": "Primeiros cliques em GTA VI — fundo azul",
           "w": 1920,
-          "h": 957
+          "h": 957,
+          "desde": "2026-12-31",
+          "cor": "#005978"
         },
         {
           "arquivo": "ForzaFotos/game_43.jpg",
           "titulo": "Alguns cliques em Vice — duas cadeiras vazias",
           "w": 1920,
-          "h": 957
+          "h": 957,
+          "desde": "2026-12-31",
+          "cor": "#2d2315"
         },
         {
           "arquivo": "ForzaFotos/for_acura.png",
           "titulo": "Acura na pista chuvosa",
           "w": 1920,
-          "h": 1080
+          "h": 1080,
+          "desde": "2026-03-09",
+          "cor": "#2b3b48"
         },
         {
           "arquivo": "ForzaFotos/for_acura_tras.png",
           "titulo": "Acura na chuva — traseira",
           "w": 1920,
-          "h": 1080
+          "h": 1080,
+          "desde": "2026-03-09",
+          "cor": "#491312"
         },
         {
           "arquivo": "ForzaFotos/for_acura_noite.png",
           "titulo": "Acura à noite",
           "w": 1920,
-          "h": 1080
+          "h": 1080,
+          "desde": "2026-03-09",
+          "cor": "#051c34"
         },
         {
           "arquivo": "ForzaFotos/for_acura_chuva.jpg",
           "titulo": "Acura na chuva",
           "w": 1920,
-          "h": 1080
+          "h": 1080,
+          "desde": "2026-09-28",
+          "cor": "#324426"
         },
         {
           "arquivo": "ForzaFotos/for_acura_bw.png",
           "titulo": "Acura em preto e branco",
           "w": 1920,
-          "h": 1080
+          "h": 1080,
+          "desde": "2026-03-09",
+          "cor": "#4f483a"
         },
         {
           "arquivo": "ForzaFotos/for_acura_praia.png",
           "titulo": "Acura na praia",
           "w": 1920,
-          "h": 1080
+          "h": 1080,
+          "desde": "2026-03-09",
+          "cor": "#4b3f31"
         },
         {
           "arquivo": "ForzaFotos/for_porsheazul.png",
           "titulo": "Porsche Taycan Turbo S na praia",
           "w": 1920,
-          "h": 1080
+          "h": 1080,
+          "desde": "2026-03-09",
+          "cor": "#57352b"
         },
         {
           "arquivo": "ForzaFotos/for_porsheazul_detalhes.png",
           "titulo": "Porsche Taycan Turbo S — detalhes",
           "w": 1920,
-          "h": 1080
+          "h": 1080,
+          "desde": "2026-03-09",
+          "cor": "#182b4b"
         },
         {
           "arquivo": "ForzaFotos/for_porsheazul_longe.png",
           "titulo": "Porsche Taycan Turbo S — visão aberta",
           "w": 1920,
-          "h": 1080
+          "h": 1080,
+          "desde": "2026-03-09",
+          "cor": "#503231"
         },
         {
           "arquivo": "ForzaFotos/for_spyder.png",
           "titulo": "Porsche 918 Spyder frontal",
           "w": 1920,
-          "h": 1080
+          "h": 1080,
+          "desde": "2026-03-09",
+          "cor": "#683a5d"
         },
         {
           "arquivo": "ForzaFotos/for_spyder_detalhe.png",
           "titulo": "Porsche 918 Spyder — detalhes",
           "w": 1920,
-          "h": 1080
+          "h": 1080,
+          "desde": "2026-03-09",
+          "cor": "#304568"
         },
         {
           "arquivo": "ForzaFotos/for_barco.png",
           "titulo": "Pequeno barco diante do vasto mar",
           "w": 1920,
-          "h": 1080
+          "h": 1080,
+          "desde": "2026-03-09",
+          "cor": "#a78d6f"
         }
       ]
     }

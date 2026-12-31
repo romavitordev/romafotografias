@@ -11,6 +11,8 @@
  * - Entradas cujo arquivo sumiu são removidas.
  * - Gera miniaturas (miniaturas/<pasta>/<foto>.jpg, 1000px) usadas
  *   na parede da exposição; a foto original abre no lightbox.
+ * - Refaz os "destaques" da entrada (ver scripts/curadoria.mjs), a
+ *   menos que "curadoria.automatica" seja false no manifesto.
  *
  * Uso local:  node scripts/gera-galeria.mjs
  * No GitHub:  roda sozinho via Action a cada push com fotos.
@@ -19,6 +21,7 @@
 import { execSync } from 'node:child_process';
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
+import { corDominante, curar } from './curadoria.mjs';
 
 const RAIZ = new URL('..', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1');
 const MANIFESTO = join(RAIZ, 'galeria', 'fotos.json');
@@ -67,6 +70,26 @@ function gerarMiniatura(arquivo) {
   return false;
 }
 
+/** Cor dominante da miniatura em hexadecimal — a curadoria aproxima cores parecidas. */
+function lerCor(arquivo) {
+  const mini = join(RAIZ, caminhoMiniatura(arquivo));
+  const tentativas = [
+    `magick "${mini}" -resize "32x32!" -colorspace sRGB -type TrueColor -depth 8 rgb:-`,
+    `convert "${mini}" -resize "32x32!" -colorspace sRGB -type TrueColor -depth 8 rgb:-`,
+    `ffmpeg -v error -i "${mini}" -vf scale=32:32 -f rawvideo -pix_fmt rgb24 -`,
+  ];
+  for (const cmd of tentativas) {
+    try {
+      const pixels = execSync(cmd, { stdio: ['ignore', 'pipe', 'ignore'] });
+      if (pixels.length === 32 * 32 * 3) return corDominante(pixels);
+    } catch {
+      /* tenta a próxima ferramenta */
+    }
+  }
+  console.warn(`! não consegui ler a cor de ${arquivo}`);
+  return undefined;
+}
+
 function tituloDoArquivo(nome) {
   const semExt = nome.replace(EXTENSOES, '');
   const semPrefixo = semExt.replace(/^(arq|for|nat|ret|capa)[_-]/i, '');
@@ -77,6 +100,7 @@ function tituloDoArquivo(nome) {
 const dados = JSON.parse(readFileSync(MANIFESTO, 'utf8'));
 let adicionadas = 0;
 let removidas = 0;
+const HOJE = new Date().toISOString().slice(0, 10);
 
 for (const cat of dados.categorias) {
   const pasta = join(RAIZ, cat.pasta);
@@ -95,7 +119,7 @@ for (const cat of dados.categorias) {
     const rel = `${cat.pasta}/${nome}`;
     if (conhecidos.has(rel.toLowerCase())) continue;
     const { w, h } = dimensoes(join(pasta, nome));
-    novas.push({ arquivo: rel, titulo: tituloDoArquivo(nome), w, h });
+    novas.push({ arquivo: rel, titulo: tituloDoArquivo(nome), w, h, desde: HOJE });
     adicionadas++;
     console.log(`+ ${rel}`);
   }
@@ -103,18 +127,27 @@ for (const cat of dados.categorias) {
   else cat.fotos.unshift(...novas);
 }
 
-// Destaques da home: descarta os que apontam pra fotos removidas
-if (Array.isArray(dados.destaques)) {
-  const existentes = new Set(dados.categorias.flatMap((c) => c.fotos.map((f) => f.arquivo)));
-  dados.destaques = dados.destaques.filter((a) => existentes.has(a));
-}
-
 // Miniaturas de todas as fotos e capas
 let miniaturas = 0;
 for (const cat of dados.categorias) {
   for (const arquivo of [cat.capa, ...cat.fotos.map((f) => f.arquivo)]) {
-    if (arquivo && existsSync(join(RAIZ, arquivo)) && gerarMiniatura(arquivo)) miniaturas++;
+    if (arquivo && existsSync(join(RAIZ, arquivo)) && gerarMiniatura(arquivo)) {
+      miniaturas++;
+      // miniatura nova = foto nova ou trocada: a cor guardada não vale mais
+      const foto = cat.fotos.find((f) => f.arquivo === arquivo);
+      if (foto) delete foto.cor;
+    }
   }
+  for (const f of cat.fotos) f.cor ??= lerCor(f.arquivo);
+}
+
+// Destaques da entrada
+if (dados.curadoria?.automatica) {
+  dados.destaques = curar(dados.categorias, dados.curadoria);
+} else if (Array.isArray(dados.destaques)) {
+  // escolhidos à mão: só descarta os que apontam pra fotos removidas
+  const existentes = new Set(dados.categorias.flatMap((c) => c.fotos.map((f) => f.arquivo)));
+  dados.destaques = dados.destaques.filter((a) => existentes.has(a));
 }
 
 writeFileSync(MANIFESTO, JSON.stringify(dados, null, 2) + '\n', 'utf8');

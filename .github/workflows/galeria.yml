@@ -3,7 +3,8 @@ name: Atualiza galeria
 # Subiu foto nova em qualquer pasta de categoria? Este workflow:
 #  1. otimiza as imagens (redimensiona pra 1920px e comprime as pesadas)
 #  2. atualiza galeria/fotos.json (títulos existentes são preservados)
-#     e gera as miniaturas da parede em miniaturas/
+#     gera as miniaturas da parede em miniaturas/ e refaz os
+#     destaques da entrada (curadoria por data e cor)
 #  3. commita o resultado — e o GitHub Pages republica sozinho.
 
 on:
@@ -20,6 +21,8 @@ on:
       - 'RetratosFotos/**'
       - 'TardeFotos/**'
       - 'capa_*'
+      # opções da curadoria, títulos e ordem editados à mão
+      - 'galeria/fotos.json'
   workflow_dispatch:
 
 permissions:
