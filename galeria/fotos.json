@@ -33,6 +33,24 @@
       "pasta": "RetratosFotos",
       "fotos": [
         {
+          "arquivo": "RetratosFotos/ret_ibiuna_carro_azul.jpg",
+          "titulo": "Tarde em Ibiúna — descalço no quintal",
+          "w": 1080,
+          "h": 1350
+        },
+        {
+          "arquivo": "RetratosFotos/ret_ibiuna_olhar.jpg",
+          "titulo": "Tarde em Ibiúna — olhar sério",
+          "w": 900,
+          "h": 1350
+        },
+        {
+          "arquivo": "RetratosFotos/ret_ibiuna_mao.jpg",
+          "titulo": "Tarde em Ibiúna — mão na lente",
+          "w": 900,
+          "h": 1350
+        },
+        {
           "arquivo": "RetratosFotos/ret_o_silencio_dele_falou_alto.jpg",
           "titulo": "O silêncio dele falou alto",
           "w": 859,
@@ -562,6 +580,24 @@
       "pasta": "NaturezaFotos",
       "fotos": [
         {
+          "arquivo": "NaturezaFotos/nat_ibiuna_pano.jpg",
+          "titulo": "Tarde em Ibiúna — pano ao vento",
+          "w": 1080,
+          "h": 1350
+        },
+        {
+          "arquivo": "NaturezaFotos/nat_ibiuna_cds.jpg",
+          "titulo": "Tarde em Ibiúna — CDs no jardim",
+          "w": 900,
+          "h": 1350
+        },
+        {
+          "arquivo": "NaturezaFotos/nat_ibiuna_vasos.jpg",
+          "titulo": "Tarde em Ibiúna — vasos no cavalete",
+          "w": 900,
+          "h": 1350
+        },
+        {
           "arquivo": "NaturezaFotos/nat_clareira_na_mata.jpg",
           "titulo": "Clareira na mata",
           "w": 1440,
@@ -650,6 +686,36 @@
       "capa": "AnimaisFotos/ani_passarinho.jpg",
       "pasta": "AnimaisFotos",
       "fotos": [
+        {
+          "arquivo": "AnimaisFotos/ani_ibiuna_papagaio.jpg",
+          "titulo": "Tarde em Ibiúna — papagaio",
+          "w": 900,
+          "h": 1350
+        },
+        {
+          "arquivo": "AnimaisFotos/ani_ibiuna_cachorro.jpg",
+          "titulo": "Tarde em Ibiúna — sesta na grama",
+          "w": 1006,
+          "h": 566
+        },
+        {
+          "arquivo": "AnimaisFotos/ani_ibiuna_galinha.jpg",
+          "titulo": "Tarde em Ibiúna — galinha entre as tábuas",
+          "w": 1080,
+          "h": 1350
+        },
+        {
+          "arquivo": "AnimaisFotos/ani_ibiuna_galinha_preta.jpg",
+          "titulo": "Tarde em Ibiúna — galinha preta",
+          "w": 1080,
+          "h": 1350
+        },
+        {
+          "arquivo": "AnimaisFotos/ani_ibiuna_abelhas.jpg",
+          "titulo": "Tarde em Ibiúna — abelhas na entrada",
+          "w": 1080,
+          "h": 1350
+        },
         {
           "arquivo": "AnimaisFotos/ani_bem_te_vi_no_muro.jpg",
           "titulo": "Velho pássaro pensa sobre a vida",
@@ -975,73 +1041,73 @@
         },
         {
           "arquivo": "ForzaFotos/game_32.jpg",
-          "titulo": "Rastro violeta",
+          "titulo": "Primeiros cliques em GTA VI — rastro violeta",
           "w": 1920,
           "h": 1080
         },
         {
           "arquivo": "ForzaFotos/game_33.jpg",
-          "titulo": "Entre os juncos",
+          "titulo": "Alguns cliques em Vice — entre os juncos",
           "w": 1920,
           "h": 1035
         },
         {
           "arquivo": "ForzaFotos/game_34.jpg",
-          "titulo": "Farol aceso",
+          "titulo": "Alguns cliques em Vice — farol aceso",
           "w": 1920,
           "h": 1080
         },
         {
           "arquivo": "ForzaFotos/game_35.jpg",
-          "titulo": "Fumaça e neon",
+          "titulo": "Alguns cliques em Vice — fumaça e neon",
           "w": 1920,
           "h": 1080
         },
         {
           "arquivo": "ForzaFotos/game_36.jpg",
-          "titulo": "Voando baixo",
+          "titulo": "Primeiros cliques em GTA VI — voando baixo",
           "w": 1920,
           "h": 814
         },
         {
           "arquivo": "ForzaFotos/game_37.jpg",
-          "titulo": "De olho no retrovisor",
+          "titulo": "Alguns cliques em Vice — de olho no retrovisor",
           "w": 1920,
           "h": 1106
         },
         {
           "arquivo": "ForzaFotos/game_38.jpg",
-          "titulo": "Braço na janela",
+          "titulo": "Alguns cliques em Vice — braço na janela",
           "w": 1920,
           "h": 1106
         },
         {
           "arquivo": "ForzaFotos/game_39.jpg",
-          "titulo": "O vendedor de flores",
+          "titulo": "Primeiros cliques em GTA VI — o vendedor de flores",
           "w": 1920,
           "h": 814
         },
         {
           "arquivo": "ForzaFotos/game_40.jpg",
-          "titulo": "Uma cerveja à sombra",
+          "titulo": "Primeiros cliques em GTA VI — uma cerveja à sombra",
           "w": 1920,
           "h": 1080
         },
         {
           "arquivo": "ForzaFotos/game_41.jpg",
-          "titulo": "Jet ski ao entardecer",
+          "titulo": "Primeiros cliques em GTA VI — jet ski ao entardecer",
           "w": 1920,
           "h": 957
         },
         {
           "arquivo": "ForzaFotos/game_42.jpg",
-          "titulo": "Fundo azul",
+          "titulo": "Primeiros cliques em GTA VI — fundo azul",
           "w": 1920,
           "h": 957
         },
         {
           "arquivo": "ForzaFotos/game_43.jpg",
-          "titulo": "Duas cadeiras vazias",
+          "titulo": "Alguns cliques em Vice — duas cadeiras vazias",
           "w": 1920,
           "h": 957
         },
